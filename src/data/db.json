@@ -1,0 +1,58 @@
+{
+  "stiki": [
+    {
+      "id": "1",
+      "ime": "Ana",
+      "priimek": "Cvetko",
+      "tel_st": "041 806 7776"
+    },
+    {
+      "id": "818",
+      "ime": "ana",
+      "priimek": "Majcen",
+      "tel_st": "652 885"
+    },
+    {
+      "id": "2",
+      "ime": "test",
+      "priimek": "priim",
+      "tel_st": "+386 41 806 778"
+    },
+    {
+      "id": "426",
+      "ime": "Mark",
+      "priimek": "Kova",
+      "tel_st": "068 123 456"
+    },
+    {
+      "id": "1768309319830",
+      "ime": "Ziva",
+      "priimek": "Sumak",
+      "tel_st": "031897667"
+    },
+    {
+      "id": "1768309799973",
+      "ime": "Ismar",
+      "priimek": "Muz",
+      "tel_st": "+386 41 806 778"
+    },
+    {
+      "id": "1768318616306",
+      "ime": "blaz",
+      "priimek": "dez",
+      "tel_st": "5656"
+    },
+    {
+      "id": "1768805238039",
+      "ime": "Ziva",
+      "priimek": "Majcen",
+      "tel_st": "12345"
+    },
+    {
+      "id": "1768907474359",
+      "ime": "test",
+      "priimek": "test",
+      "tel_st": "123"
+    }
+  ]
+}
